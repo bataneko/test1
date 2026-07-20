@@ -1,5 +1,8 @@
 import Link from "next/link";
 
+/*
+2026.4.20　サイト構築アレンジ
+ */
 export default function Home() {
   return (
     <main className="p-10">

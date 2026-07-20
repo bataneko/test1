@@ -1,3 +1,20 @@
+---
+title: "KateXテスト"
+date: ""
+updated: ""
+category: ""
+subcategory: ""
+tags: []
+description: ""
+draft: false
+---
+
+## 概要
+
+## 本文
+
+## まとめ
+
 ## テスト
 
 インライン数式

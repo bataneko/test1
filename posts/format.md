@@ -1,6 +1,7 @@
 ---
 title: ""
 date: ""
+updated: ""
 category: ""
 subcategory: ""
 tags: []
